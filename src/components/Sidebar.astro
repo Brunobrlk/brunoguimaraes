@@ -29,6 +29,7 @@ const navItems = [
       return (
         <a
           href={item.href}
+          data-astro-prefetch
           class:list={[
             "flex items-center gap-3 rounded-xl px-4 py-3 mx-2 transition-all active:scale-[0.98]",
             isActive
@@ -58,6 +59,7 @@ const navItems = [
     return (
       <a
         href={item.href}
+        data-astro-prefetch
         class:list={[
           "flex flex-col items-center justify-center w-full h-full gap-1",
           isActive ? "text-[#3DDB85]" : "text-slate-500",
