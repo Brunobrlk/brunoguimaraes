@@ -17,7 +17,7 @@ import MainLayout from "../layouts/MainLayout.astro";
         <h2 class="font-headline text-[24px] leading-[32px] tracking-[-0.01em] font-semibold text-on-surface mb-2">Send a Message</h2>
         <p class="font-body text-[14px] leading-[20px] text-on-surface-variant mb-8">I'll try my best to get back to you as soon as possible.</p>
 
-        <form class="space-y-6">
+        <form id="contact-form" novalidate class="space-y-6">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div class="space-y-2">
               <label class="font-body text-[12px] leading-[16px] tracking-[0.5px] font-medium text-on-surface" for="name">Name</label>
@@ -28,6 +28,7 @@ import MainLayout from "../layouts/MainLayout.astro";
                 placeholder="John Doe"
                 type="text"
               />
+              <p id="name-error" class="hidden font-body text-[12px] leading-[16px] tracking-[0.5px] text-error mt-1"></p>
             </div>
             <div class="space-y-2">
               <label class="font-body text-[12px] leading-[16px] tracking-[0.5px] font-medium text-on-surface" for="email">Email</label>
@@ -38,6 +39,7 @@ import MainLayout from "../layouts/MainLayout.astro";
                 placeholder="john@example.com"
                 type="email"
               />
+              <p id="email-error" class="hidden font-body text-[12px] leading-[16px] tracking-[0.5px] text-error mt-1"></p>
             </div>
           </div>
           <div class="space-y-2">
@@ -49,6 +51,7 @@ import MainLayout from "../layouts/MainLayout.astro";
               placeholder="How can I help you?"
               type="text"
             />
+            <p id="subject-error" class="hidden font-body text-[12px] leading-[16px] tracking-[0.5px] text-error mt-1"></p>
           </div>
           <div class="space-y-2">
             <label class="font-body text-[12px] leading-[16px] tracking-[0.5px] font-medium text-on-surface" for="message">Message</label>
@@ -59,10 +62,13 @@ import MainLayout from "../layouts/MainLayout.astro";
               placeholder="Your message here..."
               rows="5"
             ></textarea>
+            <p id="message-error" class="hidden font-body text-[12px] leading-[16px] tracking-[0.5px] text-error mt-1"></p>
           </div>
           <button
-            class="bg-primary text-on-primary font-body text-[14px] leading-[20px] tracking-[0.1px] font-semibold px-8 py-3.5 rounded-full hover:bg-surface-tint shadow-sm hover:shadow-md transition-all active:scale-95 flex items-center justify-center gap-2 w-full md:w-auto"
+            id="submit-btn"
+            class="bg-primary text-on-primary font-body text-[14px] leading-[20px] tracking-[0.1px] font-semibold px-8 py-3.5 rounded-full hover:bg-surface-tint shadow-sm hover:shadow-md transition-all active:scale-95 flex items-center justify-center gap-2 w-full md:w-auto opacity-50 cursor-not-allowed"
             type="submit"
+            disabled
           >
             <span class="material-symbols-outlined text-[20px]">send</span>
             Send Message
@@ -141,3 +147,143 @@ import MainLayout from "../layouts/MainLayout.astro";
     </div>
   </main>
 </MainLayout>
+
+<script>
+  document.addEventListener('astro:page-load', () => {
+    const form = document.getElementById('contact-form');
+    if (!form) return;
+
+    const nameInput = document.getElementById('name');
+    const emailInput = document.getElementById('email');
+    const subjectInput = document.getElementById('subject');
+    const messageInput = document.getElementById('message');
+    const submitBtn = document.getElementById('submit-btn');
+
+    const errors = {
+      name: document.getElementById('name-error'),
+      email: document.getElementById('email-error'),
+      subject: document.getElementById('subject-error'),
+      message: document.getElementById('message-error'),
+    };
+
+    const isValidEmail = (email) => {
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return emailRegex.test(email);
+    };
+
+    const validateForm = () => {
+      let isValid = true;
+      
+      const nameVal = nameInput.value.trim();
+      const emailVal = emailInput.value.trim();
+      const subjectVal = subjectInput.value.trim();
+      const messageVal = messageInput.value.trim();
+
+      if (!nameVal) isValid = false;
+      if (!emailVal || !isValidEmail(emailVal)) isValid = false;
+      if (!subjectVal) isValid = false;
+      if (!messageVal || messageVal.length < 10) isValid = false;
+
+      submitBtn.disabled = !isValid;
+      if (isValid) {
+        submitBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+      } else {
+        submitBtn.classList.add('opacity-50', 'cursor-not-allowed');
+      }
+    };
+
+    const showError = (field, msg) => {
+      const el = errors[field];
+      if (el) {
+        el.textContent = msg;
+        el.classList.remove('hidden');
+      }
+    };
+
+    const hideError = (field) => {
+      const el = errors[field];
+      if (el) {
+        el.classList.add('hidden');
+      }
+    };
+
+    const handleBlur = (input, field, validateFn) => {
+      input.addEventListener('blur', () => {
+        input.value = input.value.trim(); // Trim whitespace on blur
+        const errorMsg = validateFn(input.value);
+        if (errorMsg) {
+          showError(field, errorMsg);
+          input.classList.add('border-error');
+          input.classList.remove('border-surface-variant', 'focus:border-primary');
+          input.classList.add('focus:border-error', 'focus:ring-error/50');
+        } else {
+          hideError(field);
+          input.classList.remove('border-error', 'focus:border-error', 'focus:ring-error/50');
+          input.classList.add('border-surface-variant', 'focus:border-primary');
+        }
+        validateForm();
+      });
+
+      input.addEventListener('input', () => {
+        if (!errors[field].classList.contains('hidden')) {
+           const errorMsg = validateFn(input.value.trim());
+           if (!errorMsg) {
+             hideError(field);
+             input.classList.remove('border-error', 'focus:border-error', 'focus:ring-error/50');
+             input.classList.add('border-surface-variant', 'focus:border-primary');
+           }
+        }
+        validateForm();
+      });
+    };
+
+    handleBlur(nameInput, 'name', (val) => val ? null : 'Name is required.');
+    handleBlur(emailInput, 'email', (val) => {
+      if (!val) return 'Email is required.';
+      if (!isValidEmail(val)) return 'Please enter a valid email address.';
+      return null;
+    });
+    handleBlur(subjectInput, 'subject', (val) => val ? null : 'Subject is required.');
+    handleBlur(messageInput, 'message', (val) => {
+      if (!val) return 'Message is required.';
+      if (val.length < 10) return 'Message is too short.';
+      return null;
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      
+      // Final trim before processing
+      nameInput.value = nameInput.value.trim();
+      emailInput.value = emailInput.value.trim();
+      subjectInput.value = subjectInput.value.trim();
+      messageInput.value = messageInput.value.trim();
+
+      // Construct email body
+      const bodyText = `Name: ${nameInput.value}\nEmail: ${emailInput.value}\n\nMessage:\n${messageInput.value}`;
+      const encodedSubject = encodeURIComponent(subjectInput.value);
+      const encodedBody = encodeURIComponent(bodyText);
+      const mailtoLink = `mailto:brunoguimaraes.dev@gmail.com?subject=${encodedSubject}&body=${encodedBody}`;
+
+      // Open email client
+      window.location.href = mailtoLink;
+
+      // Provide visual feedback for success
+      const originalText = submitBtn.innerHTML;
+      submitBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check</span>Sent Successfully!';
+      submitBtn.classList.remove('bg-primary');
+      submitBtn.classList.add('bg-primary-container', 'text-on-primary-container');
+      
+      setTimeout(() => {
+        form.reset();
+        submitBtn.innerHTML = originalText;
+        submitBtn.classList.remove('bg-primary-container', 'text-on-primary-container');
+        submitBtn.classList.add('bg-primary');
+        validateForm();
+      }, 3000);
+    });
+
+    // Run initial validation to set button state
+    validateForm();
+  });
+</script>
