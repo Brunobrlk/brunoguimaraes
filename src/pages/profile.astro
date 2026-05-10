@@ -1,0 +1,290 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+
+const coreSkills = [
+  {
+    title: "Core & Architecture",
+    tags: ["Kotlin", "Java", "MVVM", "Clean Architecture", "Repository Pattern", "Dependency Injection (Hilt)", "Lifecycle Components", "App Components", "Coroutines", "Flow"],
+  },
+  {
+    title: "UI & User Experience",
+    tags: ["XML / View System (Classic Views)", "ViewBinding", "Material Design 2 & 3", "Jetpack Navigation"],
+  },
+  {
+    title: "Data & Networking",
+    tags: ["Room", "DataStore", "SQLite", "Retrofit", "REST APIs", "JSON (Gson/Moshi)", "Paging", "WorkManager"],
+  },
+];
+
+const qualitySkills = [
+  {
+    title: "Testing",
+    tags: ["JUnit", "Espresso", "Unit Testing", "UI Testing"],
+  },
+  {
+    title: "Performance",
+    tags: ["App Startup Optimization", "Memory Optimization", "ANR Handling", "Profiling Tools"],
+  },
+];
+
+const ecosystem = [
+  {
+    title: "Firebase & Cloud",
+    tags: ["Analytics", "Crashlytics", "Firestore", "Authentication", "Cloud Messaging (FCM)", "Remote Config", "Performance Monitoring", "AdMob"],
+  },
+  {
+    title: "DevOps & CI/CD",
+    tags: ["Git", "GitHub Actions", "Jenkins", "Bitrise", "Docker", "Linux & Bash"],
+  },
+  {
+    title: "Distribution",
+    tags: ["Google Play Store", "Amazon Appstore", "Huawei AppGallery", "APKPure", "Aptoide", "Uptodown"],
+  },
+  {
+    title: "Supporting Technologies",
+    tags: ["REST & JSON", "SQL / SQLite", "Gradle & Groovy", "Python & Flask", "Dart & Flutter", "C", "Scrum"],
+  },
+];
+---
+
+<MainLayout title="Profile - Bruno de Sousa" currentPage="/profile">
+  <main class="flex-1 p-6 md:p-10 lg:p-16 overflow-y-auto">
+    <!-- Header -->
+    <header class="mb-12">
+      <h1 class="font-headline text-[32px] leading-[40px] tracking-[-0.02em] font-bold text-on-background mb-2">Bruno de Sousa Guimarães</h1>
+      <p class="font-headline text-[20px] leading-[28px] font-semibold text-primary mb-6">Professional Android Developer</p>
+      <div class="flex flex-wrap gap-4">
+        <div class="inline-flex items-center gap-2 px-4 py-2 bg-surface-container rounded-full shadow-sm">
+          <span class="material-symbols-outlined text-primary text-[20px]">location_on</span>
+          <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-semibold text-on-surface">Bahia, Brazil</span>
+        </div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 bg-surface-container rounded-full shadow-sm">
+          <span class="material-symbols-outlined text-primary text-[20px]">cake</span>
+          <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-semibold text-on-surface">24 Years Old</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Bento Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- About -->
+      <section class="lg:col-span-2 bg-surface-container-lowest rounded-xl p-8 shadow-[0_4px_24px_rgba(0,0,0,0.02)] border border-surface-container-low flex flex-col justify-center">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-on-secondary-container">person</span>
+          </div>
+          <h2 class="font-headline text-[20px] leading-[28px] font-semibold text-on-background">About</h2>
+        </div>
+        <p class="font-body text-[16px] leading-[24px] text-on-surface-variant leading-relaxed">
+          Dedicated and detail-oriented Professional Android Developer. Passionate about building robust, user-centric mobile applications adhering to modern design principles and architectural patterns. Constantly exploring new frameworks to deliver seamless digital experiences.
+        </p>
+      </section>
+
+      <!-- Languages -->
+      <section class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_4px_24px_rgba(0,0,0,0.02)] border border-surface-container-low">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-on-tertiary-container">language</span>
+          </div>
+          <h2 class="font-headline text-[20px] leading-[28px] font-semibold text-on-background">Languages</h2>
+        </div>
+        <ul class="space-y-4">
+          <li class="flex items-center justify-between p-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors">
+            <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-semibold text-on-surface">Portuguese</span>
+            <span class="font-body text-[12px] leading-[16px] tracking-[0.5px] font-medium px-3 py-1 bg-primary-container text-on-primary-container rounded-full">Native</span>
+          </li>
+          <li class="flex items-center justify-between p-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors">
+            <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-semibold text-on-surface">English</span>
+            <span class="font-body text-[12px] leading-[16px] tracking-[0.5px] font-medium px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full">B2–C1</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Core Engineering Skills -->
+      <section class="lg:col-span-3 bg-surface-container-lowest rounded-xl p-8 shadow-[0_4px_24px_rgba(0,0,0,0.02)] border border-surface-container-low mt-2">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-on-primary-container">code</span>
+          </div>
+          <h2 class="font-headline text-[20px] leading-[28px] font-semibold text-on-background">Core Engineering Skills</h2>
+        </div>
+
+        <!-- Skills Tree: Android Development -->
+        <div class="flex flex-col items-center w-full pb-8">
+          <div class="px-6 py-2 bg-surface-container border border-outline-variant rounded-lg font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-surface shadow-sm z-10">
+            Android Development
+          </div>
+          <div class="w-px h-6 bg-outline-variant"></div>
+          <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+            <div class="hidden md:block absolute top-0 left-[16.66%] right-[16.66%] h-px bg-outline-variant"></div>
+            {coreSkills.map((branch) => (
+              <div class="flex flex-col items-center">
+                <div class="hidden md:block w-px h-6 bg-outline-variant"></div>
+                <div class="w-full bg-surface-container rounded-xl border border-outline-variant p-6 shadow-sm mt-4 md:mt-0 transition-all hover:border-primary-fixed">
+                  <h4 class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-center mb-4 text-on-surface">{branch.title}</h4>
+                  <div class="flex flex-wrap justify-center gap-2">
+                    {branch.tags.map((tag) => (
+                      <span class="px-2.5 py-1 bg-surface border border-outline-variant rounded font-body text-[12px] leading-[16px] tracking-[0.5px] font-medium text-on-surface">{tag}</span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <!-- Skills Tree: Quality -->
+        <div class="flex flex-col items-center w-full pt-8 border-t border-outline-variant">
+          <div class="px-6 py-2 bg-surface-container border border-outline-variant rounded-lg font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-surface shadow-sm z-10">
+            Quality
+          </div>
+          <div class="w-px h-6 bg-outline-variant"></div>
+          <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-6 relative">
+            <div class="hidden md:block absolute top-0 left-[25%] right-[25%] h-px bg-outline-variant"></div>
+            {qualitySkills.map((branch) => (
+              <div class="flex flex-col items-center">
+                <div class="hidden md:block w-px h-6 bg-outline-variant"></div>
+                <div class="w-full bg-surface-container rounded-xl border border-outline-variant p-6 shadow-sm mt-4 md:mt-0 transition-all hover:border-primary-fixed">
+                  <h4 class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-center mb-4 text-on-surface">{branch.title}</h4>
+                  <div class="flex flex-wrap justify-center gap-2">
+                    {branch.tags.map((tag) => (
+                      <span class="px-2.5 py-1 bg-surface border border-outline-variant rounded font-body text-[12px] leading-[16px] tracking-[0.5px] font-medium text-on-surface">{tag}</span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- Divider -->
+      <div class="lg:col-span-3 flex items-center py-4 my-2">
+        <div class="flex-grow border-t border-outline-variant"></div>
+      </div>
+
+      <!-- Supporting Ecosystem -->
+      <section class="lg:col-span-3 bg-surface-container-lowest rounded-xl p-8 shadow-[0_4px_24px_rgba(0,0,0,0.02)] border border-surface-container-low">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-on-secondary-container">build</span>
+          </div>
+          <h2 class="font-headline text-[20px] leading-[28px] font-semibold text-on-background">Supporting Ecosystem</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {ecosystem.map((category) => (
+            <div class="bg-surface-container rounded-xl p-5 border border-transparent hover:border-outline-variant transition-all">
+              <h4 class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold mb-3 text-on-surface">{category.title}</h4>
+              <div class="flex flex-wrap gap-2">
+                {category.tags.map((tag) => (
+                  <span class="px-2.5 py-1 bg-surface border border-outline-variant rounded font-body text-[12px] leading-[16px] tracking-[0.5px] font-medium text-on-surface">{tag}</span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- CI/CD Flow -->
+      <section class="lg:col-span-3 bg-surface-container-lowest rounded-xl p-8 shadow-[0_4px_24px_rgba(0,0,0,0.02)] border border-surface-container-low mt-2 overflow-hidden">
+        <div class="mb-6">
+          <h2 class="font-headline text-[20px] leading-[28px] font-semibold text-on-background">CI/CD Flow</h2>
+        </div>
+        <div class="relative w-full overflow-x-auto pb-4">
+          <div class="flex items-center min-w-max">
+            <!-- Push Node -->
+            <div class="flex items-center shrink-0">
+              <div class="bg-primary-container border border-primary rounded-xl p-4 shadow-sm w-32 flex flex-col items-center justify-center">
+                <span class="material-symbols-outlined text-on-primary-container text-[24px] mb-1">upload_file</span>
+                <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-primary-container">Push</span>
+              </div>
+              <div class="w-12 flex items-center">
+                <svg width="48" height="20" class="overflow-visible">
+                  <path d="M 0 10 L 48 10" stroke="#bbcabc" stroke-width="2" fill="none" marker-end="url(#arrowhead)" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Tests -->
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 shadow-sm w-72 relative z-10 shrink-0">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="material-symbols-outlined text-[#3DDB85] text-[24px] icon-filled">check_circle</span>
+                <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-surface">Lint</span>
+              </div>
+              <div class="flex items-center gap-3 mb-5">
+                <span class="material-symbols-outlined text-[#3DDB85] text-[24px] icon-filled">check_circle</span>
+                <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-surface">Unit Testing</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-[#3DDB85] text-[24px] icon-filled">check_circle</span>
+                <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-surface">Instrumented Testing</span>
+              </div>
+            </div>
+
+            <!-- Branch connectors -->
+            <div class="w-16 flex items-center shrink-0">
+              <svg width="64" height="120" class="overflow-visible">
+                <defs>
+                  <marker id="arrowhead" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+                    <path d="M0,0 L6,3 L0,6 Z" fill="#bbcabc" />
+                  </marker>
+                </defs>
+                <path d="M 0 60 C 30 60, 30 20, 64 20" stroke="#bbcabc" stroke-width="2" fill="none" marker-end="url(#arrowhead)" />
+                <path d="M 0 60 C 30 60, 30 100, 64 100" stroke="#bbcabc" stroke-width="2" fill="none" marker-end="url(#arrowhead)" />
+                <circle cx="0" cy="60" r="4" fill="#bbcabc" />
+              </svg>
+            </div>
+
+            <!-- Build outputs -->
+            <div class="flex flex-col gap-6 relative z-10 shrink-0">
+              <!-- APK row -->
+              <div class="flex items-center">
+                <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm w-64 shrink-0">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[#3DDB85] text-[24px] icon-filled">check_circle</span>
+                    <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-surface">Build APK</span>
+                  </div>
+                </div>
+                <div class="w-12 flex items-center shrink-0">
+                  <svg width="48" height="20" class="overflow-visible">
+                    <path d="M 0 10 L 48 10" stroke="#bbcabc" stroke-width="2" fill="none" marker-end="url(#arrowhead)" />
+                  </svg>
+                </div>
+                <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm w-72 shrink-0">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[#3DDB85] text-[24px] icon-filled">check_circle</span>
+                    <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-surface">Deploy Amazon Appstore</span>
+                  </div>
+                </div>
+              </div>
+              <!-- AAB row -->
+              <div class="flex items-center">
+                <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm w-64 shrink-0">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[#3DDB85] text-[24px] icon-filled">check_circle</span>
+                    <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-surface">Build AAB</span>
+                  </div>
+                </div>
+                <div class="w-12 flex items-center shrink-0">
+                  <svg width="48" height="20" class="overflow-visible">
+                    <path d="M 0 10 L 48 10" stroke="#bbcabc" stroke-width="2" fill="none" marker-end="url(#arrowhead)" />
+                  </svg>
+                </div>
+                <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 shadow-sm w-72 shrink-0">
+                  <div class="flex items-center gap-3 mb-5">
+                    <span class="material-symbols-outlined text-[#3DDB85] text-[24px] icon-filled">check_circle</span>
+                    <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-surface">Deploy Play Store</span>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[#3DDB85] text-[24px] icon-filled">check_circle</span>
+                    <span class="font-body text-[14px] leading-[20px] tracking-[0.1px] font-bold text-on-surface">Deploy Huawei AppGallery</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</MainLayout>

@@ -1,0 +1,120 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+
+const projects = [
+  {
+    name: "Scoreboard Lite",
+    description: "A lightweight, robust scoreboard application for tracking various sports and games.",
+    tags: ["Kotlin", "MVVM", "Material3", "Data Binding", "Live Data", "Datastore", "Coroutines", "DaggerHilt", "Firebase"],
+    screenshots: [
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuC9GEgDq84dr3HCi3WIOHGDB0oU14m9CBH1fAA8NeD4M9j6-kxqZ13ONWENo2UQ_nFcuLdnz7LEQEHRsZ7fP-jdqQe8LBtijVWsXMiJEtxrIKGw-Q9jHUtqcWsNRF4tPlmZCriw4WI65I6dh5Zshhu9GVvJoypp6KSPwcT6DZA7CzE9NP5VrGdZtR8sHYVCYijMn11y7p15-EkiA6xrUKDQLxtL8hGi9dgyqoRAiX2IM_lfgGJUsCQHCss8fGNx2JlJEpRNAyNTsQ4",
+      "https://lh3.googleusercontent.com/aida/ADBb0uhvTjDdCERpUGo2eqgxPQQJK-ktbq8GCO02A-IgIm0OaDcQwkZqydNIKqVb4aGy14uYHVX1IWzZxYJ_8g_CcIBLIzb7gWLb-jMBgNyQHVeWDHauscv7IbTitm8PI338RHes71DeFMZ-qHuGJRyOZGREtrNxwYsF-vZGOEo9cAK9BW8B0Di4VLL83ENtqFa2DN1wshoe2cdQzCrbwtO6C5dyNodgWoDd2Kvn5gGYlhe33YtahiiqWDvnAno",
+    ],
+    icon: "https://lh3.googleusercontent.com/aida/ADBb0ui4aKcxMVE-YfmcrfHgBJO2TatXL8cJxo3m11DLqrMTurLofeloHi_m3e2BCTvQb92pUoYUlDc56U0cXd4kDu4V81WSJy1yiTAncqr6FO9gdD8qnSRmbXcb8GDlOaFakbaVxgj0NlZKQD09d-toRvrZ1LzZ_lGu7lf5EVL-UuaHwbR73iy_dFtT4GL7TNOklxXa4FUDvHMuuQkLsTRWNdHCVREOKmHgVp2yoJYToJS0K2Ix1yj6QliWe6Buy_hw_epueLcnh5rF_A",
+    iconBg: "bg-primary-container/20",
+    links: {
+      playStore: "#",
+      appGallery: "#",
+      amazon: "#",
+      github: "#",
+    },
+  },
+  {
+    name: "NbaApp",
+    description: "Comprehensive basketball statistics and live scoring application with robust offline support.",
+    tags: ["Kotlin", "MVVM", "Material3", "Live Data", "Coroutines", "DaggerHilt", "Navigation UI", "App Startup", "WorkManager", "Retrofit", "Room", "Paging"],
+    screenshots: [
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuC7_eaxe3n9K2we2-7cHsv1f18wvxxLnYDzZbv0C7ZqRwwiV9HfVJs3hjPMbOVhQqr_zLpuGol0AtRMFqQ_Ml_JTMlyMmjC2ObW8Cioly31tLSnlrWjX5H6hD4VopmdNgFXDYTwy4eGMZCk2G1aDXTWEUySgKjKHBZIJLi0LIIn3oZTpLPGyghZziPXyAFQnNt9LcWkJb1tjROWgh-4Uql-u_LWUKOJTLmMV13ctCSeQO_f54-RbejSlO6N_GQKLMcgnWqSPkcfGrk",
+      "https://lh3.googleusercontent.com/aida/ADBb0uiSXvN9YqyfyxnJxsscQ2Xnb8jT8l-Tahy2rGB1-oK0b9f-OHhUu_vmeXxepxb_ThwNyWnr6psGk9XXKm6BcQZ6BiWdtFQPx7N84c94mBAfeh6EKw0q2JDdzphEcqsF3PK07rv1kt39sICbNLyeSXlaWjjJq3RIgQZ2JmQeaLi4RnvJ5gFHEt-VFrkEIzwxpBc56fqwhpvkigNJ_ZRkdx6JHtfuMSU9BEBL_gglTtXW3zdWXJtxNOI9ToE",
+    ],
+    icon: "https://lh3.googleusercontent.com/aida/ADBb0ujlGbto1aBHJJgH3rZP5lHTPVE6D01JT7i_lASeFWhYTW4_dOCwcow-95YZCesfIpiMcQNO46G-mhS-DSzdG7jEqTibbufrdyOD7MgprY_xTBHbQCNrAAO7bSpIdju2Bacr96-H26V0q1kgUyn2EnJXh4xzYkmFzDf-mQiheKn9TJE5Rb6R5vtIpwHOpZQd8_OeCBxoE77D_Jk1ZJ9bh6gS46xyiKDsFWKujdmOhZacypKoiDhFwvKe9DXvNPxvMtSOZWwgwSCB",
+    iconBg: "bg-tertiary-container/20",
+    links: {
+      playStore: "#",
+      appGallery: "#",
+      amazon: "#",
+      github: "#",
+    },
+  },
+];
+
+const storeIcons = {
+  playStore: "https://lh3.googleusercontent.com/aida/ADBb0uiOOcqIqodWJOOZiUChzkwoictu_Qkqr09ZkGAeaDhDy4D55kgGE5qwm0t94sLvaLmjBfXo25BmYh072E9D8I4FQrRg41j-hIPZBdYTZFQGLhMRaQehwaIifQqJP1cqFhTXVK_xogxlusUJB9wxftNnQOQB_4dhIc41R_MpT8qvHH-jFIVSMU3t43r5n3-tWZujLH4LCtjuasZLmTEGdRT9Q2u2bPVVOgpeodsCKhaOP2TV39qdsfDTskaNdUfkMOEUt6w6ATI4og",
+  appGallery: "https://lh3.googleusercontent.com/aida/ADBb0uimqU_pz2ADNPEwZbCxetod4ISY89WUOT8DLQEFZW3t-i8ADPN5j_ccncUXL8btsnqxbKqCoZBiX7OC7iLHJPUouGDqtoVCYZFp32KukyKiuPjy3270XcAyil9kBD5jL5TH6Gon1tFKZYhXIWkrzwHqUkuXV-Ihek3VIIe0ZalGNtDQGBEexkzafHKCLSRRXYiKE11Gi0v9t8ZPiLNxj8e6WXHzgNuEH0WwVfvocnaKds2JLdRAkBOTo4QULGXH0tftGgbq1VHMPg",
+  amazon: "https://lh3.googleusercontent.com/aida/ADBb0uhVaguMxEiKZLcDPe7Wyxq4gfx7N6hOk5f-1xxuQJTmL1RIL5wUDmjolL2In9LOkgtspwQOt-0dtlRxjwijRQkRRMHmYtULmbbqJ7kffwa63PdUCm4Y1CTkOE1LDCHEirb294qLALYuy--S0_9ZCc1hRuMy_xqlBv8JecHAc9Z5VTSF_zBN4V38jyTTlN3kKpQPKIbl8r78dNCfcV1K9aUG5SpdpOICB_aDt9N_QgGDBzEKOBoQokvjIH2oD9j4ZiAnzrw-I0BzcA",
+};
+---
+
+<MainLayout title="Projects - Bruno de Sousa Guimarães" currentPage="/projects">
+  <main class="flex-1 overflow-y-auto p-6 md:p-8 lg:p-10 flex flex-col gap-8">
+    <div class="max-w-7xl mx-auto w-full flex flex-col gap-8">
+      <header>
+        <h1 class="font-headline text-[32px] leading-[40px] tracking-[-0.02em] font-bold text-on-background">Featured Projects</h1>
+        <p class="font-body text-[16px] leading-[24px] text-on-surface-variant mt-2 max-w-2xl">A selection of native Android applications built with modern architecture and standard libraries.</p>
+      </header>
+
+      <!-- Projects Grid -->
+      <div class="grid grid-cols-1 xl:grid-cols-2 gap-8">
+        {projects.map((project) => (
+          <article class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col gap-4 border border-surface-container hover:shadow-md transition-shadow">
+            <!-- Screenshots -->
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-lg mb-4 bg-surface-container-low flex items-center justify-center gap-4 p-6">
+              <img
+                alt={`${project.name} Screenshot 1`}
+                class="w-[45%] h-full object-contain drop-shadow-xl hover:-translate-y-1 transition-transform"
+                src={project.screenshots[0]}
+              />
+              <img
+                alt={`${project.name} Screenshot 2`}
+                class="w-[45%] h-full object-contain drop-shadow-xl hover:-translate-y-1 transition-transform translate-y-4"
+                src={project.screenshots[1]}
+              />
+            </div>
+
+            <!-- Title + Icon -->
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h3 class="font-headline text-[24px] leading-[32px] tracking-[-0.01em] font-semibold text-on-surface">{project.name}</h3>
+                <p class="font-body text-[14px] leading-[20px] text-on-surface-variant mt-1">{project.description}</p>
+              </div>
+              <div class={`w-12 h-12 rounded-lg ${project.iconBg} flex items-center justify-center shrink-0`}>
+                <img alt={`${project.name} Icon`} class="w-full h-full object-cover rounded-lg" src={project.icon} />
+              </div>
+            </div>
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-2 mt-2">
+              {project.tags.map((tag) => (
+                <span class="bg-surface-container-high text-on-surface-variant font-body text-[12px] leading-[16px] tracking-[0.5px] font-medium rounded-full px-3 py-1.5">{tag}</span>
+              ))}
+            </div>
+
+            <!-- Store Links -->
+            <div class="mt-auto pt-6 border-t border-surface-container">
+              <div class="grid grid-cols-2 gap-4">
+                <a href={project.links.playStore} class="flex items-center justify-center gap-1 px-2 py-3 bg-surface-container-low rounded-lg text-on-surface font-body text-[14px] leading-[20px] tracking-[0.1px] font-semibold hover:bg-surface-container-high transition-colors w-full">
+                  <img alt="Play Store" class="w-5 h-5 object-contain" src={storeIcons.playStore} />
+                  Play Store
+                </a>
+                <a href={project.links.appGallery} class="flex items-center justify-center gap-1 px-2 py-3 bg-surface-container-low rounded-lg text-on-surface font-body text-[14px] leading-[20px] tracking-[0.1px] font-semibold hover:bg-surface-container-high transition-colors w-full">
+                  <img alt="AppGallery" class="w-5 h-5 object-contain" src={storeIcons.appGallery} />
+                  AppGallery
+                </a>
+                <a href={project.links.amazon} class="flex items-center justify-center gap-1 px-2 py-3 bg-surface-container-low rounded-lg text-on-surface font-body text-[14px] leading-[20px] tracking-[0.1px] font-semibold hover:bg-surface-container-high transition-colors w-full">
+                  <img alt="Amazon" class="w-5 h-5 object-contain" src={storeIcons.amazon} />
+                  Amazon
+                </a>
+                <a href={project.links.github} class="flex items-center justify-center gap-1 px-2 py-3 bg-surface-container-low rounded-lg text-on-surface font-body text-[14px] leading-[20px] tracking-[0.1px] font-semibold hover:bg-surface-container-high transition-colors w-full">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.791,46.836C18.502,46.53,19,45.823,19,45v-5.4c0-0.197,0.016-0.402,0.041-0.61C19.027,38.994,19.014,38.997,19,39 c0,0-3,0-3.6,0c-1.5,0-2.8-0.6-3.4-1.8c-0.7-1.3-1-3.5-2.8-4.7C8.9,32.3,9.1,32,9.7,32c0.6,0.1,1.9,0.9,2.7,2c0.9,1.1,1.8,2,3.4,2 c2.487,0,3.82-0.125,4.622-0.555C21.356,34.056,22.649,33,24,33v-0.025c-5.668-0.182-9.289-2.066-10.975-4.975 c-3.665,0.042-6.856,0.405-8.677,0.707c-0.058-0.327-0.108-0.656-0.151-0.987c1.797-0.296,4.843-0.647,8.345-0.714 c-0.112-0.276-0.209-0.559-0.291-0.849c-3.511-0.178-6.541-0.039-8.187,0.097c-0.02-0.332-0.047-0.663-0.051-0.999 c1.649-0.135,4.597-0.27,8.018-0.111c-0.079-0.5-0.13-1.011-0.13-1.543c0-1.7,0.6-3.5,1.7-5c-0.5-1.7-1.2-5.3,0.2-6.6 c2.7,0,4.6,1.3,5.5,2.1C21,13.4,22.9,13,25,13s4,0.4,5.6,1.1c0.9-0.8,2.8-2.1,5.5-2.1c1.5,1.4,0.7,5,0.2,6.6c1.1,1.5,1.7,3.2,1.6,5 c0,0.484-0.045,0.951-0.11,1.409c3.499-0.172,6.527-0.034,8.204,0.102c-0.002,0.337-0.033,0.666-0.051,0.999 c-1.671-0.138-4.775-0.28-8.359-0.089c-0.089,0.336-0.197,0.663-0.325,0.98c3.546,0.046,6.665,0.389,8.548,0.689 c-0.043,0.332-0.093,0.661-0.151,0.987c-1.912-0.306-5.171-0.664-8.879-0.682C35.112,30.873,31.557,32.75,26,32.969V33 c2.6,0,5,3.9,5,6.6V45c0,0.823,0.498,1.53,1.209,1.836C41.37,43.804,48,35.164,48,25C48,12.318,37.683,2,25,2S2,12.318,2,25 C2,35.164,8.63,43.804,17.791,46.836z" />
+                  </svg>
+                  View Source
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </main>
+</MainLayout>

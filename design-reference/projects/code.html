@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bruno de Sousa Guimarães - Projects</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#6c7b6e",
+                        "on-primary-fixed": "#00210e",
+                        "surface-container-low": "#f2f4f4",
+                        "on-tertiary-fixed": "#261a00",
+                        "secondary-fixed": "#d8e2ff",
+                        "on-surface-variant": "#3c4a3f",
+                        "outline-variant": "#bbcabc",
+                        "surface": "#f8fafa",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "primary": "#006d3c",
+                        "background": "#f8fafa",
+                        "primary-container": "#3ddb85",
+                        "secondary-fixed-dim": "#adc7ff",
+                        "on-tertiary-container": "#664a00",
+                        "surface-dim": "#d8dada",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-container": "#005b31",
+                        "tertiary-container": "#f5b700",
+                        "surface-container-highest": "#e1e3e3",
+                        "on-tertiary-fixed-variant": "#5c4300",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#67fea4",
+                        "inverse-primary": "#44e18a",
+                        "inverse-surface": "#2e3131",
+                        "surface-container": "#eceeee",
+                        "tertiary": "#795900",
+                        "on-background": "#191c1d",
+                        "tertiary-fixed": "#ffdea0",
+                        "surface-variant": "#e1e3e3",
+                        "on-surface": "#191c1d",
+                        "on-secondary-fixed": "#001a41",
+                        "surface-tint": "#006d3c",
+                        "tertiary-fixed-dim": "#fbbc09",
+                        "surface-container-high": "#e6e8e8",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#fefcff",
+                        "secondary": "#0058bb",
+                        "surface-bright": "#f8fafa",
+                        "inverse-on-surface": "#eff1f1",
+                        "secondary-container": "#1471e6",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#00522c",
+                        "on-secondary-fixed-variant": "#004493",
+                        "primary-fixed-dim": "#44e18a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "2xl": "48px",
+                        "sm": "8px",
+                        "gutter": "16px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "unit": "4px",
+                        "lg": "24px",
+                        "margin": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Manrope"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Manrope"],
+                        "label-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-sm": ["Manrope"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background flex h-screen overflow-hidden antialiased">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-screen w-72 border-r border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xl shadow-slate-200/50 dark:shadow-none hidden md:flex flex-col py-6 space-y-2 z-50">
+<div class="px-6 mb-8 flex flex-col items-start text-left">
+<h2 class="text-xl font-bold text-slate-900 dark:text-slate-50">Bruno de Sousa</h2>
+<p class="font-['Manrope'] font-medium text-sm text-slate-500/80 mt-1">Software Engineer</p>
+</div>
+<nav class="flex-1 flex flex-col space-y-2 font-['Manrope'] font-medium text-sm">
+<a class="flex items-center gap-3 text-slate-600 dark:text-slate-400 rounded-xl px-4 py-3 mx-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined">home</span>
+<span>Home</span>
+</a>
+<a class="flex items-center gap-3 text-slate-600 dark:text-slate-400 rounded-xl px-4 py-3 mx-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span>Profile</span>
+</a>
+<a class="flex items-center gap-3 text-slate-600 dark:text-slate-400 rounded-xl px-4 py-3 mx-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined">work</span>
+<span>Experience</span>
+</a>
+<a class="flex items-center gap-3 bg-[#3DDB85]/10 text-[#3DDB85] rounded-xl px-4 py-3 mx-2 active:scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">code</span>
+<span>Projects</span>
+</a>
+<a class="flex items-center gap-3 text-slate-600 dark:text-slate-400 rounded-xl px-4 py-3 mx-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+<span>Contact</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content Wrapper -->
+<div class="flex-1 flex flex-col md:ml-72 h-screen overflow-hidden bg-background">
+<!-- TopAppBar -->
+<!-- Scrollable Content Canvas -->
+<main class="flex-1 overflow-y-auto p-gutter md:p-lg lg:p-xl flex flex-col gap-xl">
+<div class="max-w-7xl mx-auto w-full flex flex-col gap-xl">
+<header>
+<h2 class="font-headline-lg text-headline-lg text-on-background">Featured Projects</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-sm max-w-2xl">A selection of native Android applications built with modern architecture and standard libraries.</p>
+</header>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-xl">
+<!-- Project Card 1: Scoreboard Lite -->
+<article class="bg-surface-container-lowest rounded-xl p-lg shadow-sm flex flex-col gap-md border border-surface-container hover:shadow-md transition-shadow">
+<div class="aspect-[4/3] w-full overflow-hidden rounded-lg mb-md bg-surface-container-low flex items-center justify-center gap-4 p-6">
+<img alt="Scoreboard Lite Screenshot 1" class="w-[45%] h-full object-contain drop-shadow-xl hover:-translate-y-1 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9GEgDq84dr3HCi3WIOHGDB0oU14m9CBH1fAA8NeD4M9j6-kxqZ13ONWENo2UQ_nFcuLdnz7LEQEHRsZ7fP-jdqQe8LBtijVWsXMiJEtxrIKGw-Q9jHUtqcWsNRF4tPlmZCriw4WI65I6dh5Zshhu9GVvJoypp6KSPwcT6DZA7CzE9NP5VrGdZtR8sHYVCYijMn11y7p15-EkiA6xrUKDQLxtL8hGi9dgyqoRAiX2IM_lfgGJUsCQHCss8fGNx2JlJEpRNAyNTsQ4"/>
+<img alt="Scoreboard Lite Screenshot 2" class="w-[45%] h-full object-contain drop-shadow-xl hover:-translate-y-1 transition-transform translate-y-4" src="https://lh3.googleusercontent.com/aida/ADBb0uhvTjDdCERpUGo2eqgxPQQJK-ktbq8GCO02A-IgIm0OaDcQwkZqydNIKqVb4aGy14uYHVX1IWzZxYJ_8g_CcIBLIzb7gWLb-jMBgNyQHVeWDHauscv7IbTitm8PI338RHes71DeFMZ-qHuGJRyOZGREtrNxwYsF-vZGOEo9cAK9BW8B0Di4VLL83ENtqFa2DN1wshoe2cdQzCrbwtO6C5dyNodgWoDd2Kvn5gGYlhe33YtahiiqWDvnAno"/>
+</div>
+<div class="flex items-start justify-between gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Scoreboard Lite</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">A lightweight, robust scoreboard application for tracking various sports and games.</p>
+</div>
+<div class="w-12 h-12 rounded-lg bg-primary-container/20 flex items-center justify-center shrink-0"><img alt="Scoreboard Icon" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida/ADBb0ui4aKcxMVE-YfmcrfHgBJO2TatXL8cJxo3m11DLqrMTurLofeloHi_m3e2BCTvQb92pUoYUlDc56U0cXd4kDu4V81WSJy1yiTAncqr6FO9gdD8qnSRmbXcb8GDlOaFakbaVxgj0NlZKQD09d-toRvrZ1LzZ_lGu7lf5EVL-UuaHwbR73iy_dFtT4GL7TNOklxXa4FUDvHMuuQkLsTRWNdHCVREOKmHgVp2yoJYToJS0K2Ix1yj6QliWe6Buy_hw_epueLcnh5rF_A"/></div>
+</div>
+<div class="flex flex-wrap gap-sm mt-sm">
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Kotlin</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">MVVM</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Material3</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Data Binding</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Live Data</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Datastore</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Coroutines</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">DaggerHilt</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Firebase</span>
+</div>
+<div class="mt-auto pt-lg border-t border-surface-container">
+<div class="grid grid-cols-2 gap-md">
+<a class="flex items-center justify-center gap-xs px-sm py-3 bg-surface-container-low rounded-lg text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors w-full" href="#">
+<img alt="Play Store" class="w-5 h-5 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uiOOcqIqodWJOOZiUChzkwoictu_Qkqr09ZkGAeaDhDy4D55kgGE5qwm0t94sLvaLmjBfXo25BmYh072E9D8I4FQrRg41j-hIPZBdYTZFQGLhMRaQehwaIifQqJP1cqFhTXVK_xogxlusUJB9wxftNnQOQB_4dhIc41R_MpT8qvHH-jFIVSMU3t43r5n3-tWZujLH4LCtjuasZLmTEGdRT9Q2u2bPVVOgpeodsCKhaOP2TV39qdsfDTskaNdUfkMOEUt6w6ATI4og"/>
+                                    Play Store
+                                </a>
+<a class="flex items-center justify-center gap-xs px-sm py-3 bg-surface-container-low rounded-lg text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors w-full" href="#">
+<img alt="AppGallery" class="w-5 h-5 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uimqU_pz2ADNPEwZbCxetod4ISY89WUOT8DLQEFZW3t-i8ADPN5j_ccncUXL8btsnqxbKqCoZBiX7OC7iLHJPUouGDqtoVCYZFp32KukyKiuPjy3270XcAyil9kBD5jL5TH6Gon1tFKZYhXIWkrzwHqUkuXV-Ihek3VIIe0ZalGNtDQGBEexkzafHKCLSRRXYiKE11Gi0v9t8ZPiLNxj8e6WXHzgNuEH0WwVfvocnaKds2JLdRAkBOTo4QULGXH0tftGgbq1VHMPg"/>
+                                    AppGallery
+                                </a>
+<a class="flex items-center justify-center gap-xs px-sm py-3 bg-surface-container-low rounded-lg text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors w-full" href="#">
+<img alt="Amazon" class="w-5 h-5 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhVaguMxEiKZLcDPe7Wyxq4gfx7N6hOk5f-1xxuQJTmL1RIL5wUDmjolL2In9LOkgtspwQOt-0dtlRxjwijRQkRRMHmYtULmbbqJ7kffwa63PdUCm4Y1CTkOE1LDCHEirb294qLALYuy--S0_9ZCc1hRuMy_xqlBv8JecHAc9Z5VTSF_zBN4V38jyTTlN3kKpQPKIbl8r78dNCfcV1K9aUG5SpdpOICB_aDt9N_QgGDBzEKOBoQokvjIH2oD9j4ZiAnzrw-I0BzcA"/>
+                                    Amazon
+                                </a>
+<a class="flex items-center justify-center gap-xs px-sm py-3 bg-surface-container-low rounded-lg text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors w-full" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 50 50" xmlns="http://www.w3.org/2000/svg"><path d="M17.791,46.836C18.502,46.53,19,45.823,19,45v-5.4c0-0.197,0.016-0.402,0.041-0.61C19.027,38.994,19.014,38.997,19,39 c0,0-3,0-3.6,0c-1.5,0-2.8-0.6-3.4-1.8c-0.7-1.3-1-3.5-2.8-4.7C8.9,32.3,9.1,32,9.7,32c0.6,0.1,1.9,0.9,2.7,2c0.9,1.1,1.8,2,3.4,2 c2.487,0,3.82-0.125,4.622-0.555C21.356,34.056,22.649,33,24,33v-0.025c-5.668-0.182-9.289-2.066-10.975-4.975 c-3.665,0.042-6.856,0.405-8.677,0.707c-0.058-0.327-0.108-0.656-0.151-0.987c1.797-0.296,4.843-0.647,8.345-0.714 c-0.112-0.276-0.209-0.559-0.291-0.849c-3.511-0.178-6.541-0.039-8.187,0.097c-0.02-0.332-0.047-0.663-0.051-0.999 c1.649-0.135,4.597-0.27,8.018-0.111c-0.079-0.5-0.13-1.011-0.13-1.543c0-1.7,0.6-3.5,1.7-5c-0.5-1.7-1.2-5.3,0.2-6.6 c2.7,0,4.6,1.3,5.5,2.1C21,13.4,22.9,13,25,13s4,0.4,5.6,1.1c0.9-0.8,2.8-2.1,5.5-2.1c1.5,1.4,0.7,5,0.2,6.6c1.1,1.5,1.7,3.2,1.6,5 c0,0.484-0.045,0.951-0.11,1.409c3.499-0.172,6.527-0.034,8.204,0.102c-0.002,0.337-0.033,0.666-0.051,0.999 c-1.671-0.138-4.775-0.28-8.359-0.089c-0.089,0.336-0.197,0.663-0.325,0.98c3.546,0.046,6.665,0.389,8.548,0.689 c-0.043,0.332-0.093,0.661-0.151,0.987c-1.912-0.306-5.171-0.664-8.879-0.682C35.112,30.873,31.557,32.75,26,32.969V33 c2.6,0,5,3.9,5,6.6V45c0,0.823,0.498,1.53,1.209,1.836C41.37,43.804,48,35.164,48,25C48,12.318,37.683,2,25,2S2,12.318,2,25 C2,35.164,8.63,43.804,17.791,46.836z"></path></svg>
+                                    View Source
+                                </a>
+</div>
+</div>
+</article>
+<!-- Project Card 2: NbaApp -->
+<article class="bg-surface-container-lowest rounded-xl p-lg shadow-sm flex flex-col gap-md border border-surface-container hover:shadow-md transition-shadow">
+<div class="aspect-[4/3] w-full overflow-hidden rounded-lg mb-md bg-surface-container-low flex items-center justify-center gap-4 p-6">
+<img alt="NbaApp Screenshot 1" class="w-[45%] h-full object-contain drop-shadow-xl hover:-translate-y-1 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7_eaxe3n9K2we2-7cHsv1f18wvxxLnYDzZbv0C7ZqRwwiV9HfVJs3hjPMbOVhQqr_zLpuGol0AtRMFqQ_Ml_JTMlyMmjC2ObW8Cioly31tLSnlrWjX5H6hD4VopmdNgFXDYTwy4eGMZCk2G1aDXTWEUySgKjKHBZIJLi0LIIn3oZTpLPGyghZziPXyAFQnNt9LcWkJb1tjROWgh-4Uql-u_LWUKOJTLmMV13ctCSeQO_f54-RbejSlO6N_GQKLMcgnWqSPkcfGrk"/>
+<img alt="NbaApp Screenshot 2" class="w-[45%] h-full object-contain drop-shadow-xl hover:-translate-y-1 transition-transform translate-y-4" src="https://lh3.googleusercontent.com/aida/ADBb0uiSXvN9YqyfyxnJxsscQ2Xnb8jT8l-Tahy2rGB1-oK0b9f-OHhUu_vmeXxepxb_ThwNyWnr6psGk9XXKm6BcQZ6BiWdtFQPx7N84c94mBAfeh6EKw0q2JDdzphEcqsF3PK07rv1kt39sICbNLyeSXlaWjjJq3RIgQZ2JmQeaLi4RnvJ5gFHEt-VFrkEIzwxpBc56fqwhpvkigNJ_ZRkdx6JHtfuMSU9BEBL_gglTtXW3zdWXJtxNOI9ToE"/>
+</div>
+<div class="flex items-start justify-between gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">NbaApp</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Comprehensive basketball statistics and live scoring application with robust offline support.</p>
+</div>
+<div class="w-12 h-12 rounded-lg bg-tertiary-container/20 flex items-center justify-center shrink-0"><img alt="NBA App Icon" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida/ADBb0ujlGbto1aBHJJgH3rZP5lHTPVE6D01JT7i_lASeFWhYTW4_dOCwcow-95YZCesfIpiMcQNO46G-mhS-DSzdG7jEqTibbufrdyOD7MgprY_xTBHbQCNrAAO7bSpIdju2Bacr96-H26V0q1kgUyn2EnJXh4xzYkmFzDf-mQiheKn9TJE5Rb6R5vtIpwHOpZQd8_OeCBxoE77D_Jk1ZJ9bh6gS46xyiKDsFWKujdmOhZacypKoiDhFwvKe9DXvNPxvMtSOZWwgwSCB"/></div>
+</div>
+<div class="flex flex-wrap gap-sm mt-sm">
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Kotlin</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">MVVM</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Material3</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Live Data</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Coroutines</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">DaggerHilt</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Navigation UI</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">App Startup</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">WorkManager</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Retrofit</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Room</span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-full px-[12px] py-[6px]">Paging</span>
+</div>
+<div class="mt-auto pt-lg border-t border-surface-container">
+<div class="grid grid-cols-2 gap-md">
+<a class="flex items-center justify-center gap-xs px-sm py-3 bg-surface-container-low rounded-lg text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors w-full" href="#">
+<img alt="Play Store" class="w-5 h-5 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uiOOcqIqodWJOOZiUChzkwoictu_Qkqr09ZkGAeaDhDy4D55kgGE5qwm0t94sLvaLmjBfXo25BmYh072E9D8I4FQrRg41j-hIPZBdYTZFQGLhMRaQehwaIifQqJP1cqFhTXVK_xogxlusUJB9wxftNnQOQB_4dhIc41R_MpT8qvHH-jFIVSMU3t43r5n3-tWZujLH4LCtjuasZLmTEGdRT9Q2u2bPVVOgpeodsCKhaOP2TV39qdsfDTskaNdUfkMOEUt6w6ATI4og"/>
+                                    Play Store
+                                </a>
+<a class="flex items-center justify-center gap-xs px-sm py-3 bg-surface-container-low rounded-lg text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors w-full" href="#">
+<img alt="AppGallery" class="w-5 h-5 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uimqU_pz2ADNPEwZbCxetod4ISY89WUOT8DLQEFZW3t-i8ADPN5j_ccncUXL8btsnqxbKqCoZBiX7OC7iLHJPUouGDqtoVCYZFp32KukyKiuPjy3270XcAyil9kBD5jL5TH6Gon1tFKZYhXIWkrzwHqUkuXV-Ihek3VIIe0ZalGNtDQGBEexkzafHKCLSRRXYiKE11Gi0v9t8ZPiLNxj8e6WXHzgNuEH0WwVfvocnaKds2JLdRAkBOTo4QULGXH0tftGgbq1VHMPg"/>
+                                    AppGallery
+                                </a>
+<a class="flex items-center justify-center gap-xs px-sm py-3 bg-surface-container-low rounded-lg text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors w-full" href="#">
+<img alt="Amazon" class="w-5 h-5 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhVaguMxEiKZLcDPe7Wyxq4gfx7N6hOk5f-1xxuQJTmL1RIL5wUDmjolL2In9LOkgtspwQOt-0dtlRxjwijRQkRRMHmYtULmbbqJ7kffwa63PdUCm4Y1CTkOE1LDCHEirb294qLALYuy--S0_9ZCc1hRuMy_xqlBv8JecHAc9Z5VTSF_zBN4V38jyTTlN3kKpQPKIbl8r78dNCfcV1K9aUG5SpdpOICB_aDt9N_QgGDBzEKOBoQokvjIH2oD9j4ZiAnzrw-I0BzcA"/>
+                                    Amazon
+                                </a>
+<a class="flex items-center justify-center gap-xs px-sm py-3 bg-surface-container-low rounded-lg text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors w-full" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 50 50" xmlns="http://www.w3.org/2000/svg"><path d="M17.791,46.836C18.502,46.53,19,45.823,19,45v-5.4c0-0.197,0.016-0.402,0.041-0.61C19.027,38.994,19.014,38.997,19,39 c0,0-3,0-3.6,0c-1.5,0-2.8-0.6-3.4-1.8c-0.7-1.3-1-3.5-2.8-4.7C8.9,32.3,9.1,32,9.7,32c0.6,0.1,1.9,0.9,2.7,2c0.9,1.1,1.8,2,3.4,2 c2.487,0,3.82-0.125,4.622-0.555C21.356,34.056,22.649,33,24,33v-0.025c-5.668-0.182-9.289-2.066-10.975-4.975 c-3.665,0.042-6.856,0.405-8.677,0.707c-0.058-0.327-0.108-0.656-0.151-0.987c1.797-0.296,4.843-0.647,8.345-0.714 c-0.112-0.276-0.209-0.559-0.291-0.849c-3.511-0.178-6.541-0.039-8.187,0.097c-0.02-0.332-0.047-0.663-0.051-0.999 c1.649-0.135,4.597-0.27,8.018-0.111c-0.079-0.5-0.13-1.011-0.13-1.543c0-1.7,0.6-3.5,1.7-5c-0.5-1.7-1.2-5.3,0.2-6.6 c2.7,0,4.6,1.3,5.5,2.1C21,13.4,22.9,13,25,13s4,0.4,5.6,1.1c0.9-0.8,2.8-2.1,5.5-2.1c1.5,1.4,0.7,5,0.2,6.6c1.1,1.5,1.7,3.2,1.6,5 c0,0.484-0.045,0.951-0.11,1.409c3.499-0.172,6.527-0.034,8.204,0.102c-0.002,0.337-0.033,0.666-0.051,0.999 c-1.671-0.138-4.775-0.28-8.359-0.089c-0.089,0.336-0.197,0.663-0.325,0.98c3.546,0.046,6.665,0.389,8.548,0.689 c-0.043,0.332-0.093,0.661-0.151,0.987c-1.912-0.306-5.171-0.664-8.879-0.682C35.112,30.873,31.557,32.75,26,32.969V33 c2.6,0,5,3.9,5,6.6V45c0,0.823,0.498,1.53,1.209,1.836C41.37,43.804,48,35.164,48,25C48,12.318,37.683,2,25,2S2,12.318,2,25 C2,35.164,8.63,43.804,17.791,46.836z"></path></svg>
+                                    View Source
+                                </a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</main>
+</div>
+</body></html>
